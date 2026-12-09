@@ -26,7 +26,9 @@ GitHub lists the datasets separately from the source-code archives. The two seas
 ## Reproduce the analysis
 
 1. **Set up the environment.** The SLURM scripts load R 4.6.1. The GM and GM-I benchmarks also require MATLAB. Adjust the SLURM partition and module names for your cluster. Install the R packages loaded by the scripts you plan to run. These include `TideHarmonics`, `glmnet`, `fDMA`, and `arrow` for the methodology and output aggregation, and `duckdb` for results analysis.
-2. **Run the forecasts by season.** In a separate working directory for each season, use a copy of `methodology/`, create a `logs/` directory, and set `DATA_FILE` in [`common_setup.R`](methodology/common_setup.R) to the corresponding CSV. Submit the `submit_method*_array.sh` jobs from that directory. The job names map to models as follows.
+2. **Run the forecasts by season.** In a separate working directory for each season, use a copy of `methodology/`, create a `logs/` directory, and set `DATA_FILE` in [`common_setup.R`](methodology/common_setup.R) to the corresponding CSV. Submit the `submit_method*_array.sh` jobs from that directory. For each season, run UV-ARX (method 1) and UV-ARX-N (method 2) first and let their jobs finish before starting the corresponding MV-ARX (method 3) and MV-ARX-N (method 4) jobs. This order reduces computation time for the corresponding multivariate models.
+
+   The job names map to models as follows.
 
    | Script suffix | Forecasting model |
    | --- | --- |
