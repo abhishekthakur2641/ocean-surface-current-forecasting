@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{overall rolling method summary}
+\begin{tabular}{lllllllllll}
+\hline
+Season & method & n\\_locations & RMSE\\_u & RMSE\\_v & MAE\\_u & MAE\\_v & sMAPE\\_u & sMAPE\\_v & Bias\\_u & Bias\\_v \\
+\hline
+Summer & Gauss-Markov without imputation & 2320.000 & 0.131 & 0.124 & 0.104 & 0.094 & 109.741 & 106.226 & -0.004 & -0.018 \\
+Winter & Gauss-Markov without imputation & 2320.000 & 0.116 & 0.112 & 0.092 & 0.080 & 109.251 & 109.211 & 0.044 & 0.011 \\
+Summer & Gauss-Markov & 2320.000 & 0.129 & 0.117 & 0.103 & 0.092 & 111.697 & 106.647 & -0.004 & -0.015 \\
+Winter & Gauss-Markov & 2320.000 & 0.113 & 0.098 & 0.090 & 0.078 & 108.987 & 109.183 & 0.041 & 0.011 \\
+Summer & Sparse MV ARX & 2320.000 & 0.110 & 0.095 & 0.086 & 0.073 & 95.301 & 88.963 & 0.002 & -0.008 \\
+Winter & Sparse MV ARX & 2320.000 & 0.089 & 0.083 & 0.069 & 0.065 & 89.573 & 93.279 & 0.015 & 0.004 \\
+Summer & Sparse UV ARX & 2320.000 & 0.110 & 0.094 & 0.086 & 0.073 & 95.525 & 88.825 & 0.002 & -0.008 \\
+Winter & Sparse UV ARX & 2320.000 & 0.090 & 0.083 & 0.070 & 0.065 & 90.345 & 93.062 & 0.016 & 0.004 \\
+Summer & Sparse MV ARX-neighbor & 2320.000 & 0.107 & 0.093 & 0.084 & 0.072 & 94.049 & 88.030 & 0.003 & -0.008 \\
+Winter & Sparse MV ARX-neighbor & 2320.000 & 0.087 & 0.081 & 0.067 & 0.063 & 87.969 & 91.802 & 0.015 & 0.004 \\
+Summer & Sparse UV ARX-neighbor & 2320.000 & 0.108 & 0.093 & 0.085 & 0.072 & 94.219 & 87.736 & 0.003 & -0.008 \\
+Winter & Sparse UV ARX-neighbor & 2320.000 & 0.088 & 0.081 & 0.068 & 0.063 & 88.755 & 91.464 & 0.015 & 0.004 \\
+\hline
+\end{tabular}
+\end{table}

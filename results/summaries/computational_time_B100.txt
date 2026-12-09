@@ -1,0 +1,207 @@
+============================================================
+Model: Model 0 - Gauss-Markov
+Season: Winter
+Bootstrap Iterations: 0
+Job IDs: {34217815}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 03 minutes, 45.20 seconds
+Mean execution time (hours): 0.0626
+Mean execution time (minutes): 3.7533
+Minimum execution time (hours): 0.0428
+Minimum execution time (minutes): 2.5667
+Maximum execution time (hours): 0.1508
+Maximum execution time (minutes): 9.0500
+Overall Wall-Clock time (hours): 4.3319
+============================================================
+
+============================================================
+Model: Model 0 - Gauss-Markov
+Season: Summer
+Bootstrap Iterations: 0
+Job IDs: {34217944}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 04 minutes, 02.70 seconds
+Mean execution time (hours): 0.0674
+Mean execution time (minutes): 4.0450
+Minimum execution time (hours): 0.0411
+Minimum execution time (minutes): 2.4667
+Maximum execution time (hours): 0.1378
+Maximum execution time (minutes): 8.2667
+Overall Wall-Clock time (hours): 2.5089
+============================================================
+
+============================================================
+Model: Model 0 - Gauss-Markov without imputation
+Season: Winter
+Bootstrap Iterations: 0
+Job IDs: {34217907}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 01 minutes, 20.90 seconds
+Mean execution time (hours): 0.0225
+Mean execution time (minutes): 1.3484
+Minimum execution time (hours): 0.0156
+Minimum execution time (minutes): 0.9333
+Maximum execution time (hours): 0.0450
+Maximum execution time (minutes): 2.7000
+Overall Wall-Clock time (hours): 2.4419
+============================================================
+
+============================================================
+Model: Model 0 - Gauss-Markov without imputation
+Season: Summer
+Bootstrap Iterations: 0
+Job IDs: {34217963}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 01 minutes, 41.72 seconds
+Mean execution time (hours): 0.0283
+Mean execution time (minutes): 1.6953
+Minimum execution time (hours): 0.0125
+Minimum execution time (minutes): 0.7500
+Maximum execution time (hours): 0.0608
+Maximum execution time (minutes): 3.6500
+Overall Wall-Clock time (hours): 2.4428
+============================================================
+
+============================================================
+Model: Model 1 - Sparse UV ARX
+Season: Winter
+Bootstrap Iterations: 100
+Job IDs: {34036725, 34079068}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 14 minutes, 55.24 seconds
+Mean execution time (hours): 0.2487
+Mean execution time (minutes): 14.9207
+Minimum execution time (hours): 0.1794
+Minimum execution time (minutes): 10.7667
+Maximum execution time (hours): 0.5078
+Maximum execution time (minutes): 30.4667
+Overall Wall-Clock time (hours): 4.7664*
+*1 successfully completed rerun tasks were submitted following failures in the first run, so the overall wall-clock time for each job ID has been added.
+============================================================
+
+============================================================
+Model: Model 1 - Sparse UV ARX
+Season: Summer
+Bootstrap Iterations: 100
+Job IDs: {34036872, 34079134}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 13 minutes, 56.45 seconds
+Mean execution time (hours): 0.2323
+Mean execution time (minutes): 13.9408
+Minimum execution time (hours): 0.1344
+Minimum execution time (minutes): 8.0667
+Maximum execution time (hours): 0.4364
+Maximum execution time (minutes): 26.1833
+Overall Wall-Clock time (hours): 3.2197*
+*3 successfully completed rerun tasks were submitted following failures in the first run, so the overall wall-clock time for each job ID has been added.
+============================================================
+
+============================================================
+Model: Model 2 - Sparse UV ARX-neighbor
+Season: Winter
+Bootstrap Iterations: 100
+Job IDs: {34088593}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 02 hours, 45 minutes, 47.87 seconds
+Mean execution time (hours): 2.7633
+Mean execution time (minutes): 165.7978
+Minimum execution time (hours): 0.3522
+Minimum execution time (minutes): 21.1333
+Maximum execution time (hours): 9.5769
+Maximum execution time (minutes): 574.6167
+Overall Wall-Clock time (hours): 19.0272
+============================================================
+
+============================================================
+Model: Model 2 - Sparse UV ARX-neighbor
+Season: Summer
+Bootstrap Iterations: 100
+Job IDs: {34088648}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 05 hours, 42 minutes, 46.73 seconds
+Mean execution time (hours): 5.7130
+Mean execution time (minutes): 342.7789
+Minimum execution time (hours): 0.7603
+Minimum execution time (minutes): 45.6167
+Maximum execution time (hours): 11.4311
+Maximum execution time (minutes): 685.8667
+Overall Wall-Clock time (hours): 36.8761
+============================================================
+
+============================================================
+Model: Model 3 - Sparse MV ARX
+Season: Winter
+Bootstrap Iterations: 100
+Job IDs: {34036786, 34079079}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 15 minutes, 38.38 seconds
+Mean execution time (hours): 0.2607
+Mean execution time (minutes): 15.6396
+Minimum execution time (hours): 0.1889
+Minimum execution time (minutes): 11.3333
+Maximum execution time (hours): 0.5411
+Maximum execution time (minutes): 32.4667
+Overall Wall-Clock time (hours): 3.2119*
+*1 successfully completed rerun tasks were submitted following failures in the first run, so the overall wall-clock time for each job ID has been added.
+============================================================
+
+============================================================
+Model: Model 3 - Sparse MV ARX
+Season: Summer
+Bootstrap Iterations: 100
+Job IDs: {34036922, 34079164}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 00 hours, 14 minutes, 16.01 seconds
+Mean execution time (hours): 0.2378
+Mean execution time (minutes): 14.2669
+Minimum execution time (hours): 0.1397
+Minimum execution time (minutes): 8.3833
+Maximum execution time (hours): 0.3569
+Maximum execution time (minutes): 21.4167
+Overall Wall-Clock time (hours): 2.9983*
+*1 successfully completed rerun tasks were submitted following failures in the first run, so the overall wall-clock time for each job ID has been added.
+============================================================
+
+============================================================
+Model: Model 4 - Sparse MV ARX-neighbor
+Season: Winter
+Bootstrap Iterations: 100
+Job IDs: {34087738}
+------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 02 hours, 11 minutes, 15.79 seconds
+Mean execution time (hours): 2.1877
+Mean execution time (minutes): 131.2632
+Minimum execution time (hours): 0.3419
+Minimum execution time (minutes): 20.5167
+Maximum execution time (hours): 9.2092
+Maximum execution time (minutes): 552.5500
+Overall Wall-Clock time (hours): 19.1339
+============================================================
+
+============================================================
+Model: Model 4 - Sparse MV ARX-neighbor
+Season: Summer
+Bootstrap Iterations: 100
+Job IDs: {34087863}
+-------------------------------------------------------------
+Completed array tasks: 2320
+Mean execution time: 02 hours, 10 minutes, 33.94 seconds
+Mean execution time (hours): 2.1761
+Mean execution time (minutes): 130.5656
+Minimum execution time (hours): 0.3500
+Minimum execution time (minutes): 21.0000
+Maximum execution time (hours): 9.7489
+Maximum execution time (minutes): 584.9333
+Overall Wall-Clock time (hours): 17.2008
+============================================================

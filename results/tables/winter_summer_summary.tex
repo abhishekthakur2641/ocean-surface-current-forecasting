@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{winter summer summary}
+\begin{tabular}{llllll}
+\hline
+method & n\\_locations & RMSE\\_difference\\_u & RMSE\\_difference\\_v & MAE\\_difference\\_u & MAE\\_difference\\_v \\
+\hline
+Gauss-Markov without imputation & 2320.000 & 0.015 & 0.012 & 0.012 & 0.014 \\
+Gauss-Markov & 2320.000 & 0.016 & 0.019 & 0.013 & 0.014 \\
+Sparse MV ARX & 2320.000 & 0.020 & 0.011 & 0.017 & 0.008 \\
+Sparse UV ARX & 2320.000 & 0.020 & 0.011 & 0.016 & 0.008 \\
+Sparse MV ARX-neighbor & 2320.000 & 0.020 & 0.012 & 0.017 & 0.008 \\
+Sparse UV ARX-neighbor & 2320.000 & 0.020 & 0.012 & 0.017 & 0.008 \\
+\hline
+\end{tabular}
+\end{table}

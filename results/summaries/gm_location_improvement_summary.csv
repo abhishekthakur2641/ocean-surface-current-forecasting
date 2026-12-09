@@ -1,0 +1,25 @@
+Season,method,Component,n_locations,n_valid,n_improved,n_worse,n_equal,pct_improved,pct_worse,pct_equal
+Summer,Gauss-Markov without imputation,u,2320,2320,0,0,2320,0.0000,0.0000,100.0000
+Summer,Gauss-Markov without imputation,v,2320,2320,0,0,2320,0.0000,0.0000,100.0000
+Winter,Gauss-Markov without imputation,u,2320,2320,0,0,2320,0.0000,0.0000,100.0000
+Winter,Gauss-Markov without imputation,v,2320,2320,0,0,2320,0.0000,0.0000,100.0000
+Summer,Gauss-Markov,u,2320,2320,1435,885,0,61.8534,38.1466,0.0000
+Summer,Gauss-Markov,v,2320,2320,1389,931,0,59.8707,40.1293,0.0000
+Winter,Gauss-Markov,u,2320,2320,1684,485,151,72.5862,20.9052,6.5086
+Winter,Gauss-Markov,v,2320,2320,1463,706,151,63.0603,30.4310,6.5086
+Summer,Sparse MV ARX,u,2320,2320,2280,40,0,98.2759,1.7241,0.0000
+Summer,Sparse MV ARX,v,2320,2320,2303,17,0,99.2672,0.7328,0.0000
+Winter,Sparse MV ARX,u,2320,2320,2316,4,0,99.8276,0.1724,0.0000
+Winter,Sparse MV ARX,v,2320,2320,2316,4,0,99.8276,0.1724,0.0000
+Summer,Sparse UV ARX,u,2320,2320,2268,52,0,97.7586,2.2414,0.0000
+Summer,Sparse UV ARX,v,2320,2320,2305,15,0,99.3534,0.6466,0.0000
+Winter,Sparse UV ARX,u,2320,2320,2314,6,0,99.7414,0.2586,0.0000
+Winter,Sparse UV ARX,v,2320,2320,2315,5,0,99.7845,0.2155,0.0000
+Summer,Sparse MV ARX-neighbor,u,2320,2320,2287,33,0,98.5776,1.4224,0.0000
+Summer,Sparse MV ARX-neighbor,v,2320,2320,2307,13,0,99.4397,0.5603,0.0000
+Winter,Sparse MV ARX-neighbor,u,2320,2320,2317,3,0,99.8707,0.1293,0.0000
+Winter,Sparse MV ARX-neighbor,v,2320,2320,2318,2,0,99.9138,0.0862,0.0000
+Summer,Sparse UV ARX-neighbor,u,2320,2320,2289,31,0,98.6638,1.3362,0.0000
+Summer,Sparse UV ARX-neighbor,v,2320,2320,2310,10,0,99.5690,0.4310,0.0000
+Winter,Sparse UV ARX-neighbor,u,2320,2320,2317,3,0,99.8707,0.1293,0.0000
+Winter,Sparse UV ARX-neighbor,v,2320,2320,2319,1,0,99.9569,0.0431,0.0000

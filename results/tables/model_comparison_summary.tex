@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{model comparison summary}
+\begin{tabular}{lllllllllll}
+\hline
+Season & comparison & method\\_A & method\\_B & n\\_locations & mean\\_improvement\\_u & mean\\_improvement\\_v & median\\_improvement\\_u & median\\_improvement\\_v & pct\\_locations\\_improved\\_u & pct\\_locations\\_improved\\_v \\
+\hline
+Summer & Joint modeling & Sparse UV ARX & Sparse MV ARX & 2320.000 & 0.349 & -0.072 & 0.291 & 0.007 & 69.095 & 50.259 \\
+Summer & Joint modeling with neighbors & Sparse UV ARX-neighbor & Sparse MV ARX-neighbor & 2320.000 & 0.318 & -0.261 & 0.313 & -0.140 & 73.793 & 43.707 \\
+Summer & MV neighbor benefit & Sparse MV ARX & Sparse MV ARX-neighbor & 2320.000 & 2.100 & 1.645 & 2.028 & 1.606 & 90.000 & 86.379 \\
+Summer & UV neighbor benefit & Sparse UV ARX & Sparse UV ARX-neighbor & 2320.000 & 2.130 & 1.831 & 2.020 & 1.801 & 89.784 & 89.526 \\
+Winter & Joint modeling & Sparse UV ARX & Sparse MV ARX & 2320.000 & 0.922 & -0.028 & 0.758 & 0.023 & 76.552 & 51.336 \\
+Winter & Joint modeling with neighbors & Sparse UV ARX-neighbor & Sparse MV ARX-neighbor & 2320.000 & 1.009 & -0.204 & 0.867 & -0.120 & 82.371 & 44.310 \\
+Winter & MV neighbor benefit & Sparse MV ARX & Sparse MV ARX-neighbor & 2320.000 & 2.632 & 2.180 & 2.616 & 1.995 & 95.043 & 94.828 \\
+Winter & UV neighbor benefit & Sparse UV ARX & Sparse UV ARX-neighbor & 2320.000 & 2.549 & 2.352 & 2.530 & 2.191 & 94.526 & 95.517 \\
+\hline
+\end{tabular}
+\end{table}
